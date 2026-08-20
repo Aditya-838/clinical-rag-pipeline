@@ -22,7 +22,7 @@ The project demonstrates:
 
 ### Requirements
 
-- Python 3.10+
+- Python 3.12
 - Google Gemini API key
 
 ### Installation
