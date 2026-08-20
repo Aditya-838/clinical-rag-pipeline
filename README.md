@@ -234,7 +234,6 @@ clinical-rag-pipeline/
 │   ├── orchestrator.py
 │   ├── test_rag_generation.py
 │   ├── test_orchestrator.py
-│   ├── test_all_questions.py
 │   ├── evaluate_retrieval.py
 │   └── evaluate_generation.py
 │
