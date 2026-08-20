@@ -1,0 +1,362 @@
+[
+  {
+    "question": "What are the steps to assess acute illness?",
+    "answer": "Based on the provided document, the steps to assess acute illness are as follows:\n\n**In all patients:**\n* **Ask:** Cough or difficult breathing?\n* **Check** for undernutrition and anaemia.\n* **Look** in the mouth (and respond to volunteered mouth/throat problems).\n* **Ask** about pain. If the patient is in pain, grade the pain, determine its location, consider the cause, and manage it using Palliative Care guidelines.\n* **Ask:** \"Are you taking any medications?\"\n* **Respond** to volunteered problems or observed signs.\n* **Mark** with an X on the recording form all the main symptoms the patient has.\n\n**Assess for any of the following specific symptoms if they are volunteered or observed:**\n* Fever \n* Diarrhoea \n* Genito-urinary symptoms or lower abdominal pain (in a woman or man)\n* Genital or anal sore or ulcer \n* Skin problem or lump \n* Headache or neurological problem or painful feet \n* Mental problem (if the patient complains of or appears depressed, anxious, sad, fatigued, has an alcohol problem, or has recurrent multiple complaints)\n\n**Additional Steps:**\n* **Assess and treat other problems:** For problems not included in the Acute Care module, use national and other existing guidelines.\n* **Laboratory tests:** If laboratory tests are required, follow the instructions in the \"Laboratory Tests\" section at the end of the module.",
+    "expected_pages": [
+      6,
+      7,
+      8
+    ],
+    "retrieved_pages": [
+      {
+        "page_start": 7,
+        "page_end": 7,
+        "section": "Acute illness assessment"
+      },
+      {
+        "page_start": 6,
+        "page_end": 6,
+        "section": "Acute illness assessment"
+      },
+      {
+        "page_start": 10,
+        "page_end": 10,
+        "section": "Emergency signs"
+      },
+      {
+        "page_start": 8,
+        "page_end": 10,
+        "section": "Acute illness assessment"
+      },
+      {
+        "page_start": 6,
+        "page_end": 6,
+        "section": "Acute illness assessment"
+      }
+    ]
+  },
+  {
+    "question": "What emergency signs should be checked first?",
+    "answer": "Based on the provided document, you should first assess **Airway and Breathing**. \n\nSpecifically, you should check for:\n* Obstruction (or if the patient appears obstructed)\n* Wheezing\n* Pulmonary oedema\n* Central cyanosis (blue mucosa)\n* Severe respiratory distress",
+    "expected_pages": [
+      9,
+      10,
+      11
+    ],
+    "retrieved_pages": [
+      {
+        "page_start": 10,
+        "page_end": 10,
+        "section": "Emergency signs"
+      },
+      {
+        "page_start": 6,
+        "page_end": 6,
+        "section": "Acute illness assessment"
+      },
+      {
+        "page_start": 11,
+        "page_end": 11,
+        "section": "Emergency signs"
+      },
+      {
+        "page_start": 8,
+        "page_end": 10,
+        "section": "Acute illness assessment"
+      },
+      {
+        "page_start": 7,
+        "page_end": 7,
+        "section": "Acute illness assessment"
+      }
+    ]
+  },
+  {
+    "question": "What should be assessed in all patients?",
+    "answer": "Based on the provided document, the following should be assessed, asked, or checked in all patients:\n\n* **Ask:** \"Cough or difficult breathing?\" \n* **Check** for undernutrition and anaemia.\n* **Look in the mouth** (and respond to volunteered mouth/throat problems).\n* **Ask about pain** (if the patient is in pain, grade the pain, determine its location, and consider the cause).\n* **Ask:** \"Are you taking any medications?\"\n* **Respond** to volunteered problems or observed signs.\n* **Mark with an X** on the recording form all the main symptoms the patient has.\n* **Perform a rapid triage assessment** using the \"Quick Check for Emergency Signs\" chart.\n* **Consider what Prevention and Prophylaxis** are required.",
+    "expected_pages": [
+      6,
+      7
+    ],
+    "retrieved_pages": [
+      {
+        "page_start": 6,
+        "page_end": 6,
+        "section": "Acute illness assessment"
+      },
+      {
+        "page_start": 8,
+        "page_end": 10,
+        "section": "Acute illness assessment"
+      },
+      {
+        "page_start": 10,
+        "page_end": 10,
+        "section": "Emergency signs"
+      },
+      {
+        "page_start": 16,
+        "page_end": 16,
+        "section": "Cough and difficult breathing"
+      },
+      {
+        "page_start": 7,
+        "page_end": 7,
+        "section": "Acute illness assessment"
+      }
+    ]
+  },
+  {
+    "question": "What should be checked for patients with cough or difficult breathing?",
+    "answer": "Based on the provided document, for patients with a cough or difficult breathing, the following should be asked, checked, and measured:\n\n**Questions to ask:**\n* **Duration:** For how long has the cough or difficult breathing lasted?\n* **Chest pain:** Are they having chest pain? (If yes: Is it new? Is it severe? Describe it.)\n* **Night sweats:** Have they had night sweats?\n* **Smoking status:** Do they smoke?\n* **Chronic conditions/treatments:** Are they on treatment for a chronic lung or heart problem or TB? Determine if the patient has been diagnosed with asthma, emphysema, chronic bronchitis (COPD), heart failure, or TB (also check the Chronic Disease Register).\n* **Previous episodes:** If they are not on treatment for a chronic condition, have they had previous episodes of cough or difficult breathing? \n  * *If recurrent:* Do these episodes wake them up at night or in the early morning? Do they occur with exercise?\n\n**Clinical assessments, measurements, and signs to check:**\n* Check if the patient is lethargic.\n* Count the breaths in 1 minute (and repeat if the count is elevated).\n* Look and listen for wheezing.\n* Determine if the patient is uncomfortable lying down.\n* Measure temperature.\n\n**Additional checks (if the patient is not able to walk unaided or appears ill):**\n* Count the pulse.\n* Measure BP (blood pressure).",
+    "expected_pages": [
+      16,
+      17
+    ],
+    "retrieved_pages": [
+      {
+        "page_start": 16,
+        "page_end": 16,
+        "section": "Cough and difficult breathing"
+      },
+      {
+        "page_start": 17,
+        "page_end": 17,
+        "section": "Cough and difficult breathing"
+      },
+      {
+        "page_start": 17,
+        "page_end": 17,
+        "section": "Cough and difficult breathing"
+      },
+      {
+        "page_start": 6,
+        "page_end": 6,
+        "section": "Acute illness assessment"
+      },
+      {
+        "page_start": 6,
+        "page_end": 6,
+        "section": "Acute illness assessment"
+      }
+    ]
+  },
+  {
+    "question": "How is fever assessed and classified?",
+    "answer": "Based on the provided document, fever is assessed and classified as follows:\n\n### **Assessment of Fever**\n* **Trigger:** Fever is assessed if the symptom is volunteered by the patient or observed by the clinician. \n* **Malaria Risk Evaluation:** The clinician determines the patient's level of malaria risk (high malaria risk, low malaria risk, or no malaria risk) and performs a malaria dipstick or smear if available.\n* **Signs to Look, Feel, and Ask For:** The clinician assesses the patient for specific signs, including:\n  * Confusion, agitation, or lethargy\n  * Ability to walk unaided\n  * Ability to drink\n  * Presence of a stiff neck\n  * Breathing rate and effort (e.g., fast and deep breathing, severe respiratory distress)\n  * Duration of the fever (e.g., whether it has lasted 7 days or more)\n  * Presence of a new rash\n  * Other apparent causes of fever\n\n---\n\n### **Classification of Fever**\nFever is classified using the IMAI acute care algorithm according to **three rules**:\n1. Use all classification tables where the patient fits the description.\n2. Start at the top of the classification table. If the patient's signs fit the first row, classify. If not, go down to the next row.\n3. Once a matching row is found, **STOP** and use only that classification row (do not go down any further).\n\nThe specific classifications depend on the patient's malaria risk:\n\n#### **1. If Fever with High Malaria Risk:**\n* **Very Severe Febrile Disease:** Classified if the patient has one or more of: confusion, agitation, lethargy, fast and deep breathing, inability to walk unaided, inability to drink, or a stiff neck.\n* **Malaria:** Classified if the patient has a fever or history of fever (and does not meet the criteria for Very Severe Febrile Disease).\n\n#### **2. If Fever with Low Malaria Risk:**\n* **Very Severe Febrile Disease:** Classified if the patient has confusion, agitation, lethargy, inability to drink, inability to walk unaided, a stiff neck, or severe respiratory distress.\n* **Malaria:** Classified if the patient has a fever or history of fever, AND no new rash, AND no other apparent cause of fever (OR has a positive malaria dipstick/smear).\n* **Fever Malaria Unlikely:** Classified if there is another apparent cause of fever, a new rash, or a negative malaria dipstick/smear.\n\n#### **3. If Fever with No Malaria Risk:**\n* **Very Severe Febrile Disease:** Classified if the patient has confusion, agitation, lethargy, inability to drink, inability to walk unaided, or a stiff neck.\n* **Persistent Fever:** Classified if the fever has lasted for 7 days or more.\n* **Simple Fever:** Classified if none of the above signs are present.",
+    "expected_pages": [
+      24,
+      25,
+      26
+    ],
+    "retrieved_pages": [
+      {
+        "page_start": 7,
+        "page_end": 7,
+        "section": "Acute illness assessment"
+      },
+      {
+        "page_start": 25,
+        "page_end": 25,
+        "section": "Fever"
+      },
+      {
+        "page_start": 26,
+        "page_end": 27,
+        "section": "Fever"
+      },
+      {
+        "page_start": 28,
+        "page_end": 28,
+        "section": "Diarrhoea"
+      },
+      {
+        "page_start": 17,
+        "page_end": 17,
+        "section": "Cough and difficult breathing"
+      }
+    ]
+  },
+  {
+    "question": "How should diarrhoea be assessed and classified?",
+    "answer": "Based on the provided document, diarrhoea should be assessed and classified as follows:\n\n### **1. Assessment (Look, Feel, and Ask)**\nIf a patient has diarrhoea, you must ask, look, and feel for specific signs:\n*   **Ask:**\n    *   For how long has the patient had diarrhoea? (If more than 14 days, ask if they have been treated before for persistent diarrhoea. If yes, with what and when?)\n    *   Is there blood in the stool?\n    *   Is the patient lethargic or unconscious?\n*   **Look:**\n    *   Look for sunken eyes.\n    *   Observe if the patient is unable to drink/drinking poorly, or if they are drinking eagerly/thirsty.\n*   **Feel:**\n    *   Pinch the skin of the inside of the forearm to see if it goes back very slowly (longer than 2 seconds) or slowly.\n\n---\n\n### **2. Classification**\nAll patients with diarrhoea must be classified for **Dehydration**. If applicable, they must also be classified for **Persistent Diarrhoea** (if diarrhoea lasts 14 days or more without blood) and/or **Dysentery** (if there is blood in the stool).\n\n#### **A. Classification for Dehydration:**\n*   **Severe Dehydration:** If the patient has two or more of the following signs:\n    *   Lethargic or unconscious\n    *   Sunken eyes\n    *   Not able to drink or drinking poorly\n    *   Skin pinch goes back very slowly (longer than 2 seconds)\n*   **Some Dehydration:** If the patient has two or more of the following signs:\n    *   Sunken eyes\n    *   Drinks eagerly, thirsty\n    *   Skin pinch goes back slowly\n*   **No Dehydration:** If there are not enough signs to classify as some or severe dehydration.\n\n#### **B. Classification if Diarrhoea Lasts 14 Days or More (and No Blood):**\n*   **Severe Persistent Diarrhoea:** Diarrhoea for 14 days or more with some or severe dehydration present.\n*   **Persistent Diarrhoea:** Diarrhoea for 14 days or more with no dehydration.\n\n#### **C. Classification if Blood is in the Stool:**\n*   **Dysentery:** Blood is present in the stool.",
+    "expected_pages": [
+      28,
+      29,
+      30
+    ],
+    "retrieved_pages": [
+      {
+        "page_start": 29,
+        "page_end": 29,
+        "section": "Diarrhoea"
+      },
+      {
+        "page_start": 28,
+        "page_end": 28,
+        "section": "Diarrhoea"
+      },
+      {
+        "page_start": 7,
+        "page_end": 7,
+        "section": "Acute illness assessment"
+      },
+      {
+        "page_start": 30,
+        "page_end": 30,
+        "section": "Diarrhoea"
+      },
+      {
+        "page_start": 10,
+        "page_end": 10,
+        "section": "Emergency signs"
+      }
+    ]
+  },
+  {
+    "question": "How are skin problems or lumps assessed?",
+    "answer": "Based on the provided document, skin problems or lumps are assessed by looking, feeling, asking specific questions, and classifying the condition based on the findings:\n\n### 1. Questions to Ask:\n* Where is the sore, skin problem, or lump?\n* Does it itch?\n* Does it hurt?\n* What is the duration?\n* Is there discharge?\n* Do other members of the family have the same problem?\n* Are you taking any medication?\n* Are there lesions? If so: Where? How many? Are they infected (red, tender, warm, pus, or crusts)?\n\n### 2. Look and Feel:\n* Feel for fluctuance and check if they are tender.\n* Feel for lymph nodes and check if they are tender.\n* Look and feel for lumps.\n* Consider/ask if it is infected for all skin lesions.\n* If the patient is on ARV therapy, assess if a skin rash could be a serious side effect.\n\n### 3. Classification and Routing:\n* **If there are enlarged lymph nodes or a mass:** Assess and classify using the table on page 41 (as Suspicious Lymph Node or Mass, Reactive Lymphadenopathy, or Persistent Generalized Lymphadenopathy).\n* **If the lesion is infected (red, tender, warm, pus, or crusts):** Assess and classify using the infection table on page 41 (as Severe Soft Tissue or Muscle Infection, Soft Tissue Infection or Folliculitis, or Impetigo or Minor Abscess).\n* **If there is an itching skin problem:** Use page 42.\n* **If there are skin sores, blisters, or pustules:** Use page 43.\n* **If there is a skin patch with no symptoms or loss of feeling:** Use page 44.\n* **If there is a painful inguinal node or ano-genital ulcer or vesicles:** See page 39.\n* **If there are dark lumps:** Consider HIV-related illness (see page 54).",
+    "expected_pages": [
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "retrieved_pages": [
+      {
+        "page_start": 40,
+        "page_end": 40,
+        "section": "Skin problems or lumps"
+      },
+      {
+        "page_start": 41,
+        "page_end": 41,
+        "section": "Skin problems or lumps"
+      },
+      {
+        "page_start": 40,
+        "page_end": 40,
+        "section": "Skin problems or lumps"
+      },
+      {
+        "page_start": 45,
+        "page_end": 46,
+        "section": "Skin problems or lumps"
+      },
+      {
+        "page_start": 44,
+        "page_end": 44,
+        "section": "Skin problems or lumps"
+      }
+    ]
+  },
+  {
+    "question": "How are headache and neurological problems assessed?",
+    "answer": "Based on the provided document, if a patient has a headache or neurological problem, they are assessed by asking specific questions and performing physical checks (\"Look and Feel\"):\n\n### **1. Questions to Ask (Patient or Family):**\n*   **General questions:**\n    *   Do you have weakness in any part of your body?\n    *   Have you had a recent accident or injury involving your head? (If neck pain or severe headache, ask if there has been any trauma).\n    *   Have you had a convulsion?\n    *   Are you taking any medications?\n    *   Assess alcohol and drug use.\n*   **Questions for the family:**\n    *   Has the patient’s behavior changed?\n    *   Is there a memory problem?\n    *   Is the patient confused? (If yes, ask when it started and determine if the patient is oriented to place and time).\n*   **If the patient has a headache, ask:**\n    *   For how long?\n    *   Are there visual defects?\n    *   Is there vomiting?\n    *   Is the pain on one side?\n    *   Is there a prior diagnosis of migraine?\n    *   If the patient has HIV, is it a new or unusual headache?\n\n---\n\n### **2. What to Look and Feel For:**\n*   **Assess for focal neurological problems by looking for:**\n    *   A face that is flaccid on one side.\n    *   Problems walking.\n    *   Problems talking.\n    *   Problems moving the eyes.\n    *   Flaccid arms or legs (if yes, test/check for loss of strength).\n*   **Feel and measure:**\n    *   Feel for a stiff neck.\n    *   Feel for sinus tenderness (if the patient has a headache).\n    *   Measure blood pressure (BP).\n*   **Assess mental state/confusion:**\n    *   Check if the patient is confused. \n    *   If the patient is confused or disoriented, look for a physical cause, or alcohol/drug/medication toxicity or withdrawal.",
+    "expected_pages": [
+      46,
+      47,
+      48
+    ],
+    "retrieved_pages": [
+      {
+        "page_start": 46,
+        "page_end": 46,
+        "section": "Headache or neurological problems"
+      },
+      {
+        "page_start": 47,
+        "page_end": 47,
+        "section": "Headache or neurological problems"
+      },
+      {
+        "page_start": 13,
+        "page_end": 13,
+        "section": "Emergency signs"
+      },
+      {
+        "page_start": 7,
+        "page_end": 7,
+        "section": "Acute illness assessment"
+      },
+      {
+        "page_start": 12,
+        "page_end": 13,
+        "section": "Emergency signs"
+      }
+    ]
+  },
+  {
+    "question": "How are mental health problems assessed?",
+    "answer": "Based on the provided document, a mental health problem assessment is conducted if a patient complains of or appears depressed, anxious, sad, fatigued, has an alcohol problem, or has recurrent multiple complaints. \n\nThe assessment involves the following steps (\"LOOK AND FEEL\" and \"IF YES, ASK\"):\n\n*   **Initial Observations:** Determine if the patient appears agitated or depressed, is oriented to time and place, is confused, has a tremor, or expresses bizarre thoughts.\n*   **If the patient expresses bizarre thoughts:** Ask if they have incredible beliefs (delusions) or see/hear things others cannot (hallucinations). Determine if they are intoxicated with alcohol or drugs that might cause these problems.\n*   **If the patient is sad, has a loss of interest, or has decreased energy:** Ask about depression symptoms, which include:\n    *   Disturbed sleep\n    *   Appetite loss (or increase)\n    *   Poor concentration\n    *   Moving slowly\n    *   Decreased libido\n    *   Loss of self-confidence or esteem\n    *   Thoughts of suicide or death\n    *   Guilty feelings\n    *   Whether they have had bad news for themselves or their family\n*   **If the patient has suicidal thoughts, assess the risk by asking:**\n    *   Do they have a plan?\n    *   Do they have the means?\n    *   Is there a fixed time frame?\n    *   Is the family aware?\n    *   Has there been a previous attempt, and how (was it potentially lethal)?\n*   **If the patient drinks alcohol:** Calculate drinks per week over the last 3 months, and ask if they have been drunk more than 2 times in the past year.\n*   **For fatigue or loss of energy:** Consider treatable causes of fatigue (such as anaemia, infection, medications, lack of exercise, sleep problems, fear of illness, or HIV disease progression). \n*   **For confusion or cognitive problems:** Refer to page 46.",
+    "expected_pages": [
+      50,
+      51,
+      52
+    ],
+    "retrieved_pages": [
+      {
+        "page_start": 7,
+        "page_end": 7,
+        "section": "Acute illness assessment"
+      },
+      {
+        "page_start": 50,
+        "page_end": 50,
+        "section": "Mental health problems"
+      },
+      {
+        "page_start": 46,
+        "page_end": 46,
+        "section": "Headache or neurological problems"
+      },
+      {
+        "page_start": 50,
+        "page_end": 50,
+        "section": "Mental health problems"
+      },
+      {
+        "page_start": 48,
+        "page_end": 50,
+        "section": "Headache or neurological problems"
+      }
+    ]
+  },
+  {
+    "question": "How are sputum samples collected for examination for TB?",
+    "answer": "Based on the provided document, sputum samples for TB examination are collected using the following steps:\n\n**1. Preparation**\n* Explain to the TB suspect that the examination is needed to check for TB bacilli in the lungs.\n* List the suspect's name and address in the Register of TB Suspects.\n* Label the sputum containers (not the lids).\n* Fill out the Request for Sputum Examination form.\n\n**2. Instruction and Demonstration**\n* Explain and demonstrate the collection steps fully and slowly:\n  * Show the suspect how to open and close the container.\n  * Breathe deeply and demonstrate a deep cough.\n  * Explain that they must produce sputum, not just saliva, by coughing deeply and spitting it carefully into the container.\n\n**3. Collection**\n* Give the suspect the container and lid.\n* Send the suspect outside to collect the sample in the open air if possible, or in a well-ventilated place with sufficient privacy.\n* Once they return, inspect the sample to ensure there is a sufficient quantity of sputum (not just saliva). If not, ask the suspect to add some more.\n\n**4. Schedule for Collecting Three Samples**\n* **Day 1:** \n  * Collect the first \"on-the-spot\" sample (Sample 1).\n  * Instruct the suspect to collect an early morning sample tomorrow (the first sputum after waking). Give them a labeled container to take home and ask them to bring it back the next day.\n* **Day 2:** \n  * Receive the early morning sample (Sample 2).\n  * Collect another \"on-the-spot\" sample (Sample 3).\n\n**5. Storage and Handling**\n* Ensure the container lid is tight.\n* Isolate each container in its own plastic bag (if possible) or wrap it in newspaper.\n* Store the samples in a cool place.\n* Wash your hands after handling, and send the samples to the laboratory.",
+    "expected_pages": [
+      106,
+      107
+    ],
+    "retrieved_pages": [
+      {
+        "page_start": 106,
+        "page_end": 106,
+        "section": "Laboratory tests"
+      },
+      {
+        "page_start": 108,
+        "page_end": 108,
+        "section": "Laboratory tests"
+      },
+      {
+        "page_start": 107,
+        "page_end": 107,
+        "section": "Laboratory tests"
+      },
+      {
+        "page_start": 109,
+        "page_end": 109,
+        "section": "Laboratory tests"
+      },
+      {
+        "page_start": 63,
+        "page_end": 63,
+        "section": "Other"
+      }
+    ]
+  }
+]

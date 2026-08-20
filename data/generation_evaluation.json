@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are the steps to assess acute illness?",
+    "expected_pages": [6, 7, 8]
+  },
+  {
+    "question": "What emergency signs should be checked first?",
+    "expected_pages": [9, 10, 11]
+  },
+  {
+    "question": "What should be assessed in all patients?",
+    "expected_pages": [6, 7]
+  },
+  {
+    "question": "What should be checked for patients with cough or difficult breathing?",
+    "expected_pages": [16, 17]
+  },
+  {
+    "question": "How is fever assessed and classified?",
+    "expected_pages": [24, 25, 26]
+  },
+  {
+    "question": "How should diarrhoea be assessed and classified?",
+    "expected_pages": [28, 29, 30]
+  },
+  {
+    "question": "How are skin problems or lumps assessed?",
+    "expected_pages": [40, 41, 42, 43, 44, 45]
+  },
+  {
+    "question": "How are headache and neurological problems assessed?",
+    "expected_pages": [46, 47, 48]
+  },
+  {
+    "question": "How are mental health problems assessed?",
+    "expected_pages": [50, 51, 52]
+  },
+  {
+    "question": "How are sputum samples collected for examination for TB?",
+    "expected_pages": [106, 107]
+  }
+]

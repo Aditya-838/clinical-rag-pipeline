@@ -1,0 +1,6 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+data/WHO_CDS_IMAI_2004.1.pdf
+src/test_gemini.py
