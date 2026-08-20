@@ -20,16 +20,6 @@ The project demonstrates:
 
 ## Setup
 
-## Data
-
-The pipeline was developed and evaluated using the WHO IMAI Acute Care document.
-
-The source PDF is not included in this repository. Place the document at:
-
-`data/WHO_CDS_IMAI_2004.1.pdf`
-
-before running the pipeline.
-
 ### Requirements
 
 - Python 3.10+
@@ -62,6 +52,16 @@ GEMINI_API_KEY=your_api_key_here
 ```
 
 Do not commit the `.env` file or expose the API key.
+
+## Data
+
+The pipeline was developed and evaluated using the WHO IMAI Acute Care document.
+
+The source PDF is not included in this repository. Place the document at:
+
+`data/WHO_CDS_IMAI_2004.1.pdf`
+
+before running the pipeline.
 
 ## Architecture
 
@@ -219,7 +219,6 @@ The generation evaluation saves progress after each successful API request and c
 clinical-rag-pipeline/
 │
 ├── data/
-│   ├── WHO_CDS_IMAI_2004.1.pdf
 │   ├── evaluation.json
 │   ├── generation_evaluation.json
 │   └── generation_results.json
@@ -235,6 +234,7 @@ clinical-rag-pipeline/
 │   ├── orchestrator.py
 │   ├── test_rag_generation.py
 │   ├── test_orchestrator.py
+│   ├── test_all_questions.py
 │   ├── evaluate_retrieval.py
 │   └── evaluate_generation.py
 │
